@@ -1,0 +1,37 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Admin Dashboard - Mtrix e-Service</title>
+    <link rel="stylesheet" href="../auth/register.css">
+    <link rel="stylesheet" href="admin.css">
+    <script src="admin.js" defer></script>
+</head>
+<body>
+
+    <main class="admin-container">
+        <div class="admin-header">
+            <h1>Admin Dashboard</h1>
+            <p>List of all registered users.</p>
+            <button id="logoutButton" class="btn-primary">Logout</button>
+        </div>
+
+        <div class="user-table-container">
+            <table id="userTable">
+                <thead>
+                    <tr>
+                        <th>Username</th>
+                        <th>Email</th>
+                        <th>Password (for demo)</th>
+                    </tr>
+                </thead>
+                <tbody>
+                    <!-- User data will be injected here by admin.js -->
+                </tbody>
+            </table>
+        </div>
+    </main>
+
+</body>
+</html>

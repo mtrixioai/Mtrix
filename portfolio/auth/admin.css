@@ -1,0 +1,51 @@
+body {
+    align-items: flex-start;
+}
+
+.admin-container {
+    background: white;
+    border-radius: 16px;
+    box-shadow: 0px 4px 20px rgba(0, 0, 0, 0.1);
+    padding: 30px;
+    width: 100%;
+    max-width: 800px;
+    margin-top: 40px;
+}
+
+.admin-header {
+    text-align: center;
+    margin-bottom: 30px;
+    border-bottom: 1px solid #eee;
+    padding-bottom: 20px;
+}
+
+.admin-header h1 {
+    margin-bottom: 8px;
+}
+
+.admin-header p {
+    color: #666;
+    margin-bottom: 20px;
+}
+
+.user-table-container {
+    width: 100%;
+    overflow-x: auto;
+}
+
+#userTable {
+    width: 100%;
+    border-collapse: collapse;
+    font-size: 15px;
+}
+
+#userTable th, #userTable td {
+    border: 1px solid #ddd;
+    padding: 12px;
+    text-align: left;
+}
+
+#userTable th {
+    background-color: #f8f8f8;
+    font-weight: 600;
+}

@@ -1,0 +1,90 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Register Account - Mtrix e-Service</title>
+    <link rel="stylesheet" href="/auth/register.css">
+    <script src="/auth/register.js" defer></script>
+</head>
+<body>
+
+    <main class="form-container">
+        <form id="registerForm" class="register-form" novalidate>
+            <div class="form-header">
+                <div class="profile-image-placeholder">M</div>
+                <h1>Register Account</h1>
+            </div>
+
+            <div id="form-error" class="form-error-message" aria-live="polite"></div>
+
+            <div class="input-group">
+                <div class="input-wrapper">
+                    <span class="input-icon">👤</span>
+                    <input type="text" name="full_name" placeholder="Your Name" required>
+                </div>
+                <div class="input-wrapper">
+                    <span class="input-icon">📛</span>
+                    <input type="text" name="username" placeholder="Username" required>
+                </div>
+                <div class="input-wrapper">
+                    <span class="input-icon">✉️</span>
+                    <input type="email" name="email" placeholder="Your Email" required>
+                </div>
+                <div class="input-wrapper">
+                    <span class="input-icon">🔒</span>
+                    <input type="password" id="password" name="password" placeholder="Password" required>
+                    <span class="toggle-password">👁️</span>
+                </div>
+                <div class="input-wrapper">
+                    <span class="input-icon">🔒</span>
+                    <input type="password" id="confirm_password" name="confirm_password" placeholder="Confirm Password" required>
+                    <span class="toggle-password">👁️</span>
+                </div>
+            </div>
+
+            <div class="checkbox-group">
+                <input type="checkbox" id="terms" name="terms" required>
+                <label for="terms">I agree to the <a href="#" id="termsLink">Terms of Service</a> & <a href="#" id="privacyLink">Privacy Policy</a></label>
+            </div>
+
+            <div class="actions">
+                <button type="submit" class="btn-primary">Register</button>
+                <p class="secondary-text">
+                    Already have an account? <a href="login.html">Login</a>
+                </p>
+            </div>
+        </form>
+    </main>
+
+    <!-- Success Popup -->
+    <div class="popup-overlay" id="popupOverlay"></div>
+    <div class="success-popup" id="successPopup">
+        <p>Account created successfully!</p>
+    </div>
+
+    <!-- Terms Popup -->
+    <div class="terms-popup" id="termsPopup">
+        <div class="terms-popup-content">
+            <button class="close-popup-btn" id="closeTermsPopup">&times;</button>
+            <h2>Terms of Service & Privacy Policy</h2>
+            <div class="terms-text">
+                <p><strong>Last Updated: [Current Date]</strong></p>
+                
+                <h3>1. Introduction</h3>
+                <p>Welcome to Mtrix e-Service ("Company", "we", "our", "us")! These Terms of Service ("Terms") govern your use of our website and services. By creating an account, you agree to be bound by these Terms.</p>
+                
+                <h3>2. Accounts</h3>
+                <p>When you create an account with us, you guarantee that the information you provide is accurate, complete, and current. You are responsible for maintaining the confidentiality of your account and password.</p>
+
+                <h3>3. Privacy Policy</h3>
+                <p>Our Privacy Policy explains how we collect, use, and disclose information that pertains to your privacy. By using the Service, you agree that we can use such data in accordance with our privacy policy.</p>
+
+                <h3>4. Termination</h3>
+                <p>We may terminate or suspend your account immediately, without prior notice or liability, for any reason whatsoever, including without limitation if you breach the Terms.</p>
+                <p><em>This is a sample template. For a real application, you must consult with a legal professional to draft your Terms of Service and Privacy Policy.</em></p>
+            </div>
+        </div>
+    </div>
+</body>
+</html>

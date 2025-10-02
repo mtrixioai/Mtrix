@@ -1,0 +1,49 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Login - Mtrix e-Service</title>
+    <link rel="stylesheet" href="/auth/register.css">
+    <script src="/auth/login.js" defer></script>
+</head>
+<body>
+
+    <main class="form-container">
+        <form id="loginForm" class="register-form" novalidate>
+            <div class="form-header">
+                <div class="profile-image-placeholder">M</div>
+                <h1>Login</h1>
+            </div>
+
+            <div id="form-error" class="form-error-message" aria-live="polite"></div>
+
+            <div class="input-group">
+                <div class="input-wrapper">
+                    <span class="input-icon">📛</span>
+                    <input type="text" name="username" placeholder="Username" required>
+                </div>
+                <div class="input-wrapper">
+                    <span class="input-icon">🔒</span>
+                    <input type="password" id="password" name="password" placeholder="Password" required>
+                    <span class="toggle-password">👁️</span>
+                </div>
+            </div>
+
+            <div class="actions">
+                <button type="submit" class="btn-primary">Login</button>
+                <p class="secondary-text">
+                    Don't have an account? <a href="register.html">Register</a>
+                </p>
+            </div>
+        </form>
+    </main>
+
+    <!-- Success Popup -->
+    <div class="popup-overlay" id="popupOverlay"></div>
+    <div class="success-popup" id="successPopup">
+        <p>Login successful!</p>
+    </div>
+
+</body>
+</html>
